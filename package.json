@@ -1,0 +1,17 @@
+{
+  "name": "projtclean",
+  "version": "1.0.0",
+  "description": "exame",
+    "type": "module",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+"scripts": {
+    "start": "node src/index.js",
+    "test": "jest"
+  },
+  "author": "edson",
+  "license": "ISC"
+}
